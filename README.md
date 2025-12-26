@@ -13,7 +13,7 @@ A Java-based Student Management System that provides a graphical user interface 
 ---
 
 ## Features
-- Add new student records
+- Add new student records 
 - Search student details
 - Update existing student information
 - Delete student records
