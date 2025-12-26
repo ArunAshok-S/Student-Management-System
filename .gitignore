@@ -1,0 +1,8 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore MySQL driver JAR
+Driver/
+
+# Ignore PNG images
+*.png
